@@ -57,3 +57,4 @@ PRODUCT_PACKAGE_OVERLAYS += device/epam/aosp-xenvm-trout/overlay
 PRODUCT_VENDOR_PROPERTIES += vendor.ser.gnss-uart=/dev/vport6p2
 
 PRODUCT_PACKAGES += xenvm_overlay_connectivity
+PRODUCT_PACKAGES += com.android.apex.cts.shim
