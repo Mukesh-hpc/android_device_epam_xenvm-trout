@@ -8,3 +8,6 @@ genfscon sysfs /devices/platform/uevent u:object_r:sysfs_gpu:s0
 
 # virtio system disk: init writes queue/discard_max_bytes
 genfscon sysfs /devices/platform/33000000.pcie/pci0000:00/0000:00:01.0/virtio0/block/vda/queue/discard_max_bytes u:object_r:sysfs_block_discard:s0
+
+# USB xHCI controller sysfs labeling for Xen DomA
+genfscon sysfs /devices/platform/33000000.pcie/pci0000:00/0000:00:09.0/usb1 u:object_r:sysfs_usb:s0
