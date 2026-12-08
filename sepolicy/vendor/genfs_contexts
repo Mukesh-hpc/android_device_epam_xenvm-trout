@@ -11,3 +11,8 @@ genfscon sysfs /devices/platform/33000000.pcie/pci0000:00/0000:00:01.0/virtio0/b
 
 # USB xHCI controller sysfs labeling for Xen DomA
 genfscon sysfs /devices/platform/33000000.pcie/pci0000:00/0000:00:09.0/usb1 u:object_r:sysfs_usb:s0
+genfscon sysfs /devices/platform/33000000.pcie/pci0000:00/0000:00:09.0/usb2 u:object_r:sysfs_usb:s0
+
+# Virtual USB host controller sysfs labeling for Xen DomA
+genfscon sysfs /devices/platform/vhci_hcd.0/usb3 u:object_r:sysfs_usb:s0
+genfscon sysfs /devices/platform/vhci_hcd.0/usb4 u:object_r:sysfs_usb:s0
