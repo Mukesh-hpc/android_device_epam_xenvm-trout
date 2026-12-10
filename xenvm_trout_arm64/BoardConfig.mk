@@ -54,6 +54,9 @@ BOARD_BOOTCONFIG += androidboot.wifi_mac_prefix=5554
 # Declare DDR size to Android for VTS bootloader validation
 BOARD_BOOTCONFIG += androidboot.ddr_size=8GB
 
+# Fix VtsBootconfigTest: Configure graphics Composer APEX via bootconfig
+BOARD_BOOTCONFIG += androidboot.vendor.apex.com.android.hardware.graphics.composer=com.android.hardware.graphics.composer.drm_hwcomposer.apex
+
 # Override trout cmdline
 BOARD_KERNEL_CMDLINE = enforcing=0
 BOARD_KERNEL_CMDLINE += mac80211_hwsim.radios=0
